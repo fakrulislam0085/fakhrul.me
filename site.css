@@ -464,3 +464,20 @@ header nav [aria-current]{text-decoration-color:var(--orange);text-decoration-th
 .sub .resources .words-list a:hover strong{text-decoration-color:var(--orange)}
 /* phone: keep the whole head in the home video */
 @media (max-width:599px){.home .hero video{object-position:84% 50%}}
+/* phone: over the video only the menu; Email me sits with the other buttons */
+.links .hi{display:none}
+@media (max-width:899px){
+  .home header:not(.solid) .me,.home header:not(.solid) .mail{display:none}
+  .links .hi{display:inline-block;background:#fff;color:var(--ink);border-color:#fff}
+  .hello .links{flex-wrap:wrap;gap:10px}
+  .links a{padding-inline:16px}
+  /* command box: full width line, Copy under it */
+  .cmd{flex-direction:column;align-items:stretch;gap:12px;padding:16px}
+  .cmd code{font-size:min(3.6vw,15px)}
+  .cmd .repo{display:block;padding-left:1.6em}
+  /* footer: the photo opens the footer, it does not trail after it */
+  .home .end,.end{padding-top:0;gap:36px}
+  .end figure{order:-1;margin:-28px 20px 0;position:relative;z-index:2}
+  .end figure img{border-radius:var(--round);box-shadow:0 14px 34px #0004}
+  .end .end-text{padding-bottom:48px}
+}
